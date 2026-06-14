@@ -1,0 +1,11 @@
+node_modules/
+dist/
+build/
+.env
+.env.local
+socialapp-backend/uploads/*
+!socialapp-backend/uploads/.gitkeep
+*.log
+.vscode/
+.idea/
+.DS_Store
